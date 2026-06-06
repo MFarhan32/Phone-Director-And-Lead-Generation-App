@@ -14,7 +14,7 @@
 //   try {
 //     // Initialize GridFS bucket
 //     const bucket = await initializeGridFSBucket();
-    
+
 //     // Store bucket in app locals for later use
 //     app.locals.bucket = bucket;
 
@@ -63,8 +63,13 @@ connect().then(async (db) => {
     app.locals.bucket = bucket;
 
     // Start the server
-    server.listen(8000, () => {
-      console.log("Server running on port 8000");
+    // server.listen(8000, () => {
+    //   console.log("Server running on port 8000");
+    // });
+    const PORT = process.env.PORT || 8000;
+
+    server.listen(PORT, () => {
+      console.log(`Server running on port ${PORT}`);
     });
   } catch (err) {
     console.error("Error initializing GridFSBucket:", err);
