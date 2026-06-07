@@ -1,7 +1,6 @@
-import React, { useState } from 'react';
-import axios from 'axios';
-import Cookies from 'js-cookie';
-
+// import React, { useState } from 'react';
+// import axios from 'axios';
+// import Cookies from 'js-cookie';
 const Modal = ({show, Close, title, children}) => {
 
     if(!show)
